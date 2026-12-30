@@ -37,7 +37,7 @@ cases:
     loot:
       - { material: DIAMOND, amount: 1, weight: 5, name: '&b&lАлмаз', rarity: '&d&lЭпический' }
       - { material: EMERALD, amount: 3, weight: 40, name: '&a&lИзумруд' }
-      - { material: NETHERITE_UPGRADE, amount: 1, weight: 1, name: '&6&lНetherite', rarity: '&6&lЛегендарный' }
+      - { material: NETHERITE_UPGRADE, amount: 1, weight: 1, name: '&6&lНезеритовое обновление', rarity: '&6&lЛегендарный' }
   currency-treasury:
     type: currency
     cost: 250
